@@ -1,0 +1,11 @@
+STUDENT PERFORMANCE - CLASS SUMMARY
+====================================
+Number of students: 15
+Class average: 74.12%
+Students passing all subjects: 15
+Pass rate: 100.00%
+Top student in this dataset: Myra (95.75%)
+Average attendance: 79.47%
+Average study hours: 2.43
+
+Note: These results use fictional sample data and the grading rules in README.md.
